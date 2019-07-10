@@ -1,1 +1,3 @@
 Custom Sidebar
+
+<Something smart>
