@@ -1,1 +1,1 @@
-Footer
+Footer is the same at the end of every page
